@@ -32,5 +32,5 @@ Data Engineer | AI/ML Engineer | Data Analyst | Software Developer
 ### 📫 Connect with Me
 
 - **Email:** syauqinaiffatulauni02@gmail.com
-- **LinkedIn:** [My LinkedIn](https://linkedin.com/in/syauqina-iffatul-auni)
+- **LinkedIn:** [My LinkedIn](https://www.linkedin.com/in/syauqinaiffatulauni/)
 - **GitHub:** [My GitHub](https://github.com/syauqinaiffatulauni)
